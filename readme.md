@@ -1,3 +1,44 @@
+<div align="center">
+
+# 🐜 Algoritmos Bio-Inspirados no Problema da Mochila
+
+**Benchmark de 8 meta-heurísticas inspiradas na natureza resolvendo a Mochila 0/1 com até 10 mil itens**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Meta--heurísticas-2E7D32?style=for-the-badge" alt="Meta-heurísticas" />
+
+</div>
+
+---
+
+## 🎯 O que é
+
+O **Problema da Mochila 0/1** pede a combinação de itens de maior valor que cabe numa capacidade fixa. Com milhares de itens, testar todas as combinações é inviável, e é aí que entram as meta-heurísticas inspiradas na natureza.
+
+Este projeto implementa do zero, com NumPy, **oito algoritmos**, e compara qualidade da solução × tempo de execução em instâncias de **1.500** e **10.000** itens:
+
+| 🧬 Evolutivos | 🐝 Enxames | 🌿 Outros |
+|---|---|---|
+| Genetic Algorithm (GA) | Ant Colony (ACO) · Particle Swarm (PSO) · Bee Algorithm | Cuckoo Search · Bat · Firefly · Whale Optimization (WOA) |
+
+## 🏆 Destaques
+
+- **Melhor qualidade:** ACO, com o maior valor nas duas instâncias (313.168 com 10 mil itens), porém o mais lento.
+- **Mais rápidos:** WOA e PSO, com ~3 s para 10 mil itens e ótima relação valor/tempo.
+- **Estabilidade numérica:** um *overflow* na sigmoide do Bat Algorithm foi resolvido com *clipping* em ±50.
+
+## ▶️ Como executar
+
+```bash
+pip install numpy
+python main.py
+```
+
+O script gera instâncias aleatórias, roda os oito algoritmos e imprime valor e tempo de cada um.
+
+---
+
 ## Relatório de Benchmark: Problema da Mochila 0/1
 
 ### 1. Introdução
